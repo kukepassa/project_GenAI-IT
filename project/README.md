@@ -41,27 +41,29 @@ streamlit run app.py
 
 Примеры использования
 1. Нахождение площади треугольника
-![img_1.png](img_1.png)
-![img_2.png](img_2.png)
+<img width="791" height="1093" alt="img_1" src="https://github.com/user-attachments/assets/7bbc92dd-f51e-4d31-8c1f-fcf5c1057bfc" />
+
+<img width="777" height="1161" alt="img_2" src="https://github.com/user-attachments/assets/597f0309-03f3-4a00-a338-7d313c790179" />
 
 2. Умножение двух чисел на языке джава
 
-![img_3.png](img_3.png)
-![img_4.png](img_4.png)
+<img width="846" height="1151" alt="img_3" src="https://github.com/user-attachments/assets/6f671750-5fa7-4e41-a2db-34989ae3d84e" />
+
+<img width="699" height="1152" alt="img_4" src="https://github.com/user-attachments/assets/550034b6-3de2-497c-8241-9086b10a3101" />
 
 3. Напиши программу которая реализует BFS графа
 
-![img_5.png](img_5.png)
-![img_6.png](img_6.png)
+<img width="703" height="1190" alt="img_5" src="https://github.com/user-attachments/assets/0bffa61f-16f4-4e9a-9898-27c6655e7c76" />
+
+<img width="672" height="1186" alt="img_6" src="https://github.com/user-attachments/assets/497fa008-9da2-4fa8-a212-1ddd78668421" />
 
 4. Ошибка API
 
-![img_7.png](img_7.png)
+<img width="627" height="389" alt="img_7" src="https://github.com/user-attachments/assets/1cf5acd1-7db3-46c6-bfc9-c24253842d5c" />
+
 
 5. Ввод пустой строки
-
-![img_8.png](img_8.png)
-
+<img width="599" height="268" alt="img_8" src="https://github.com/user-attachments/assets/0b04a40c-68c9-48ad-abd4-d0446bf0f0af" />
 Структура файлов
 
 project/
@@ -112,5 +114,6 @@ Streamlit отображает 4 блока:
    - Generated Tests
    - Lint Report
    - История запросов
+
 
 Если на любом этапе возникает ошибка (пустой ввод, проблема API и т.д.) — она логируется и отображается пользователю в консоли и на сайте.
