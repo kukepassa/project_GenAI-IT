@@ -64,6 +64,7 @@ streamlit run app.py
 
 5. Ввод пустой строки
 <img width="599" height="268" alt="img_8" src="https://github.com/user-attachments/assets/0b04a40c-68c9-48ad-abd4-d0446bf0f0af" />
+
 Структура файлов
 
 project/
@@ -117,3 +118,4 @@ Streamlit отображает 4 блока:
 
 
 Если на любом этапе возникает ошибка (пустой ввод, проблема API и т.д.) — она логируется и отображается пользователю в консоли и на сайте.
+
